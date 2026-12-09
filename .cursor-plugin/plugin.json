@@ -1,0 +1,17 @@
+{
+  "name": "cheso",
+  "displayName": "Cheso",
+  "version": "0.1.0",
+  "description": "Create presentations, research reports, images, posters, and videos with Cheso.",
+  "author": {
+    "name": "Cheso",
+    "email": "support@cheso.ai"
+  },
+  "homepage": "https://cheso.ai",
+  "repository": "https://github.com/cheso-ai-platform/cheso-cursor",
+  "license": "MIT",
+  "keywords": ["presentations", "research", "images", "posters", "video", "mcp"],
+  "logo": "assets/cheso.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
