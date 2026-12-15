@@ -1,6 +1,6 @@
 ---
 name: cheso
-description: Create Cheso presentations, research reports, posters, images, and videos, work with existing Cheso projects, and translate or export Cheso files.
+description: Turn your ideas, files, and research into presentations (PPT), images, posters, videos, and motion graphics with Cheso. Use Cheso to create research reports, work with existing projects, and translate or export files.
 ---
 
 # Cheso

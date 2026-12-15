@@ -1,6 +1,6 @@
 # Cheso for Cursor
 
-Use Cheso from Cursor Agent to create presentations, research reports, posters, images, and videos. Connect your Cheso account to check your credit balance, work with existing projects, and translate or export files.
+Turn your ideas, files, and research into presentations (PPT), images, posters, videos, and motion graphics with Cheso. Connect your Cheso account to check your credit balance, work with existing projects, and translate or export files.
 
 ## Install and connect
 
